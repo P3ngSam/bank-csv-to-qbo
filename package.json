@@ -1,0 +1,28 @@
+{
+  "name": "bank-csv-to-qbo",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI to clean messy bank CSVs, merge overlapping months, deduplicate repeats, fix DD/MM dates & sign flips, and export QuickBooks Online, Xero, or OFX/QBO files.",
+  "type": "module",
+  "bin": {
+    "bank-csv-to-qbo": "./bin/convert.mjs"
+  },
+  "scripts": {
+    "test": "node test/convert.test.mjs"
+  },
+  "keywords": [
+    "csv-to-qbo",
+    "csv-to-ofx",
+    "quickbooks",
+    "xero",
+    "bookkeeping",
+    "accounting",
+    "bank-statement",
+    "offline",
+    "cli"
+  ],
+  "author": "P3ngSam (https://localstatement.p3ngsam.com/csv-to-qbo/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
